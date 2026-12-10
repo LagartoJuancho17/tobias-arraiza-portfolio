@@ -79,6 +79,26 @@ import postItWallGameImagen2 from "../assets/projects/postItWallGame/postItWallG
 import postItWallGameImagen3 from "../assets/projects/postItWallGame/postItWallGameimagen3.jpeg";
 import postItWallGameImagen4 from "../assets/projects/postItWallGame/postItWallGameimagen4.jpeg";
 
+// Star Wars Web (Drillot Wars) Images & Videos
+import starWarsWebPortada from "../assets/projects/starWarsWeb/starWarsWebportada.png";
+import starWarsWebHero from "../assets/projects/starWarsWeb/starWarsWebhero.mp4";
+import starWarsWebHero2 from "../assets/projects/starWarsWeb/starWarsWebhero2.mp4";
+import starWarsWebHero3 from "../assets/projects/starWarsWeb/starWarsWebhero3.mp4";
+import starWarsWebImagen1 from "../assets/projects/starWarsWeb/starWarsWebimagen1.webp";
+import starWarsWebImagen2 from "../assets/projects/starWarsWeb/starWarsWebimagen2.webp";
+import starWarsWebImagen3 from "../assets/projects/starWarsWeb/starWarsWebimagen3.webp";
+import starWarsWebImagen4 from "../assets/projects/starWarsWeb/starWarsWebimagen4.webp";
+
+// COLAB Streaming Images & Videos
+import colabPortada from "../assets/projects/colab/colabportada.png";
+import colabHero from "../assets/projects/colab/colabhero.mp4";
+import colabHero2 from "../assets/projects/colab/colabhero2.mp4";
+import colabHero3 from "../assets/projects/colab/colabhero3.mp4";
+import colabImagen1 from "../assets/projects/colab/colabimagen1.webp";
+import colabImagen2 from "../assets/projects/colab/colabimagen2.webp";
+import colabImagen3 from "../assets/projects/colab/colabimagen3.webp";
+import colabImagen4 from "../assets/projects/colab/colabimagen4.webp";
+
 // KAHA GYM GESTOR
 
 export const projectsData = [
@@ -116,6 +136,81 @@ export const projectsData = [
       img4: postItWallGameImagen4,
     },
     thumbnail: postItWallGamePortada,
+  },
+  {
+    id: "star-wars-web",
+    year: "2026",
+    client: "Drillot Wars",
+    studio: "Tobias Arraiza",
+    role: "Interactive Web Design & 3D Development",
+    category: "UX/UI",
+    title: {
+      es: "Drillot Wars - Experiencia Web Interactiva",
+      en: "Drillot Wars - Interactive Web Experience",
+    },
+    description1: {
+      es: "Drillot Wars es una experiencia web interactiva inspirada en el universo de Star Wars que invita a recorrer la galaxia en primera persona. A través de un mapa estelar 3D, saltos al hiperespacio y vistas orbitales y de superficie de mundos icónicos como Tatooine y Mustafar, el sitio combina narrativa cinematográfica, diseño sonoro y exploración en tiempo real.",
+      en: "Drillot Wars is an interactive web experience inspired by the Star Wars universe that invites users to explore the galaxy firsthand. Through a 3D star map, hyperspace jumps, and orbital and surface views of iconic worlds like Tatooine and Mustafar, the site blends cinematic storytelling, sound design, and real-time exploration.",
+    },
+    description2: {
+      es: "La plataforma integra cronologías interactivas de los Episodios I al VI, fichas de planetas, transmisiones de audio entrantes, forja de sables de luz y secuencias jugables como el duelo en Mustafar, con soporte para control tradicional o seguimiento de mano mediante cámara. Todo el diseño prioriza una dirección de arte editorial oscura, microinteracciones fluidas y una inmersión total en el navegador.",
+      en: "The platform features interactive timelines across Episodes I to VI, planet dossiers, incoming audio transmissions, a lightsaber forge, and playable sequences like the duel on Mustafar—supporting both traditional controls and camera-based hand tracking. The entire interface prioritizes dark editorial art direction, fluid micro-interactions, and full browser immersion.",
+    },
+    subInfo: {
+      branding: { es: "Web Design", en: "Web Design" },
+      uiux: { es: "Experiencia 3D / UI", en: "3D Experience / UI" },
+      development: { es: "Desarrollo Creativo", en: "Creative Development" },
+    },
+    link: "https://star-wars-galaxy-atlas.vercel.app/",
+    linkText: {
+      es: "Visitar Web",
+      en: "Visit Website",
+    },
+    images: {
+      hero: starWarsWebHero,
+      hero2: starWarsWebHero2,
+      hero3: starWarsWebHero3,
+      img1: starWarsWebImagen1,
+      img2: starWarsWebImagen2,
+      img3: starWarsWebImagen3,
+      img4: starWarsWebImagen4,
+    },
+    thumbnail: starWarsWebPortada,
+  },
+  {
+    id: "colab",
+    year: "2026",
+    client: "COLAB Streaming | UMAI",
+    studio: "Tobias Arraiza",
+    role: "Brand Identity, Campaign & Environmental Design",
+    category: "Branding",
+    title: {
+      es: "COLAB Streaming - Identidad Integral y Campaña",
+      en: "COLAB Streaming - Brand Identity & Campaign",
+    },
+    description1: {
+      es: "Desarrollo integral de identidad visual y sistema de comunicación para COLAB Streaming, el canal de streaming universitario de UMAI. El concepto parte de cuatro franjas cromáticas inspiradas en las barras de ajuste de la televisión, que codifican los cuatro programas de la grilla: Cover (música y cultura), Collage (arte y visuales), Corta (cine y series) y Cosmos (ciencia y futuro).",
+      en: "Comprehensive visual identity and communication system for COLAB Streaming, UMAI's university streaming channel. The concept builds on four color stripes inspired by classic television test bars, color-coding the four shows in the lineup: Cover (music & culture), Collage (art & visuals), Corta (film & series), and Cosmos (science & future).",
+    },
+    description2: {
+      es: "El sistema se despliega de manera coherente en cuatro ejes: identidad global y sub-marcas, aplicaciones impresas y vía pública (volantes, tríptico, aviso de prensa, afiches, valla y merchandising), diseño de un stand modular de 12 m² concebido como un set abierto al público, y campaña en medios digitales (X, Facebook, Instagram, piezas audiovisuales y landing page).",
+      en: "The visual system spans four cohesive pillars: global identity and show sub-brands, print and out-of-home applications (flyers, trifold brochure, press ad, posters, billboard, and merchandise), a 12 m² modular exhibition stand designed as an open-to-the-public broadcast set, and a full digital campaign across X, Facebook, Instagram, motion assets, and a dedicated landing page.",
+    },
+    subInfo: {
+      branding: { es: "Identidad Global", en: "Brand Identity" },
+      uiux: { es: "Campaña & Digital", en: "Campaign & Digital" },
+      development: { es: "Stand & Gráfica", en: "Stand & Print" },
+    },
+    images: {
+      hero: colabHero,
+      hero2: colabHero2,
+      hero3: colabHero3,
+      img1: colabImagen1,
+      img2: colabImagen2,
+      img3: colabImagen3,
+      img4: colabImagen4,
+    },
+    thumbnail: colabPortada,
   },
   {
     id: "longbow",
