@@ -69,7 +69,54 @@ import longbowImagen2 from "../assets/projects/longbow/longbowimagen2.webp";
 import longbowImagen3 from "../assets/projects/longbow/longbowimagen3.mp4";
 import longbowImagen4 from "../assets/projects/longbow/longbowimagen4.webp";
 
+// Post-It Wall Game Images & Videos
+import postItWallGamePortada from "../assets/projects/postItWallGame/postItWallGameportada.webp";
+import postItWallGameHero from "../assets/projects/postItWallGame/postItWallGamehero.mp4";
+import postItWallGameHero2 from "../assets/projects/postItWallGame/postItWallGamehero2.jpeg";
+import postItWallGameHero3 from "../assets/projects/postItWallGame/postItWallGamehero3.mp4";
+import postItWallGameImagen1 from "../assets/projects/postItWallGame/postItWallGameimagen1.jpeg";
+import postItWallGameImagen2 from "../assets/projects/postItWallGame/postItWallGameimagen2.jpeg";
+import postItWallGameImagen3 from "../assets/projects/postItWallGame/postItWallGameimagen3.jpeg";
+import postItWallGameImagen4 from "../assets/projects/postItWallGame/postItWallGameimagen4.jpeg";
+
+// KAHA GYM GESTOR
+
 export const projectsData = [
+  {
+    id: "post-it-wall-game",
+    year: "2026",
+    client: "Post-It Wall Game",
+    studio: "Tobias Arraiza",
+    role: "Interactive Installation & Creative Development",
+    category: "Mapping",
+    title: {
+      es: "Post-It Wall - Juego Interactivo ",
+      en: "Post-It Wall - Interactive Projection Game",
+    },
+    description1: {
+      es: "Post-It Wall es una instalación lúdica e interactiva que combina visión por computadora, física 2D y projection mapping en tiempo real. Pegando post-its de distintos colores sobre una pizarra o pared, los jugadores construyen recorridos físicos para guiar pelotas proyectadas desde el punto de inicio hasta la llegada evitando obstáculos.",
+      en: "Post-It Wall is an interactive playful installation that combines real-time computer vision, 2D physics, and projection mapping. By sticking colored Post-it notes onto a whiteboard or wall, players build physical courses to guide projected balls from the starting point to the goal while avoiding obstacles.",
+    },
+    description2: {
+      es: "El sistema detecta automáticamente la posición, orientación y color de cada nota adhesiva mediante cámara, calibrando la proyección con precisión milimétrica sobre la superficie real. Además, cuenta con un panel web de control en vivo para calibración, selección de niveles y disparo por gestos, transformando un objeto cotidiano en una interfaz tangible de juego.",
+      en: "The system automatically detects the position, rotation, and color of each sticky note via camera, calibrating the projection with pixel-level precision onto the physical surface. It also features a live web control panel for calibration, level selection, and gesture-based triggering, turning an everyday object into a tangible gaming interface.",
+    },
+    subInfo: {
+      branding: { es: "Projection Mapping", en: "Projection Mapping" },
+      uiux: { es: "Visión por Computadora", en: "Computer Vision" },
+      development: { es: "Desarrollo Creativo", en: "Creative Development" },
+    },
+    images: {
+      hero: postItWallGameHero,
+      hero2: postItWallGameHero2,
+      hero3: postItWallGameHero3,
+      img1: postItWallGameImagen1,
+      img2: postItWallGameImagen2,
+      img3: postItWallGameImagen3,
+      img4: postItWallGameImagen4,
+    },
+    thumbnail: postItWallGamePortada,
+  },
   {
     id: "longbow",
     year: "2026",
