@@ -20,6 +20,7 @@ const Archive = () => {
   const [selectedArchive, setSelectedArchive] = useState(null);
   const [isVideoMuted, setIsVideoMuted] = useState(true);
   const containerRef = useRef(null);
+  const tickAudioRef = useRef(null);
   const lenis = useLenis();
 
   useEffect(() => {
@@ -38,7 +39,7 @@ const Archive = () => {
   }, [selectedArchive, lenis]);
 
   useEffect(() => {
-    const initialSet = Array(120)
+    const initialSet = Array(20)
       .fill()
       .flatMap((_, i) =>
         archiveProjects.map((archive, j) => ({
@@ -111,8 +112,11 @@ const Archive = () => {
                 className="archive-item" 
                 onMouseEnter={() => {
                   if (archive.originalIndex !== activeIndex) {
-                    const tickSound = new Audio(tickSfx);
-                    tickSound.play().catch(e => console.log(e));
+                    if (!tickAudioRef.current) {
+                      tickAudioRef.current = new Audio(tickSfx);
+                    }
+                    tickAudioRef.current.currentTime = 0;
+                    tickAudioRef.current.play().catch(() => {});
                     setActiveIndex(archive.originalIndex);
                   }
                 }}
@@ -164,13 +168,13 @@ const Archive = () => {
                     <>
                       <div className="grid-2">
                         {selectedArchive.galleryImages.slice(0, 2).map((img, i) => (
-                          <img key={`archive-img-2-${i}`} src={img} alt={`Project image 2col ${i}`} className="archive-modal-image" />
+                          <img key={`archive-img-2-${i}`} src={img} alt={`Project image 2col ${i}`} className="archive-modal-image" loading="lazy" decoding="async" />
                         ))}
                       </div>
                       {selectedArchive.galleryImages.length > 2 && (
                         <div className="grid-3">
                           {selectedArchive.galleryImages.slice(2, 5).map((img, i) => (
-                            <img key={`archive-img-3-${i}`} src={img} alt={`Project image 3col ${i}`} className="archive-modal-image" />
+                            <img key={`archive-img-3-${i}`} src={img} alt={`Project image 3col ${i}`} className="archive-modal-image" loading="lazy" decoding="async" />
                           ))}
                         </div>
                       )}

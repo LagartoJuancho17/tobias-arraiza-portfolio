@@ -6,18 +6,21 @@
 @font-face {
   font-family: "Notch Grotesk";
   font-weight: 300;
+  font-display: swap;
   src: url("./assets/fonts/NotchGrotesk-Light.ttf") format("truetype");
 }
 
 @font-face {
   font-family: "Notch Grotesk";
   font-weight: 500;
+  font-display: swap;
   src: url("./assets/fonts/NotchGrotesk-Regular.ttf") format("truetype");
 }
 
 @font-face {
   font-family: "Notch Grotesk";
   font-weight: 700;
+  font-display: swap;
   src: url("./assets/fonts/NotchGrotesk-Bold.ttf") format("truetype");
 }
 

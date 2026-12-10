@@ -203,6 +203,11 @@
   justify-content: flex-start;
 }
 
+.projects .row-deferred {
+  content-visibility: auto;
+  contain-intrinsic-size: auto none auto 600px;
+}
+
 .projects .row:nth-child(even) {
   justify-content: flex-end;
 }

@@ -12,12 +12,16 @@ const Preview = ({ project }) => {
           loop 
           muted 
           playsInline 
+          preload="metadata"
+          width={640}
+          height={480}
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
         />
       ) : (
         <img 
           src={project.heroImage || ""} 
-          alt="currently selected source" 
+          alt={project.name || "Project preview"} 
+          decoding="async"
           style={{ width: "100%", height: "100%", objectFit: "cover" }}
         />
       )}

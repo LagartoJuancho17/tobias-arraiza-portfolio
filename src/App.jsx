@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, lazy, Suspense } from "react";
 import { Routes, Route, useLocation } from "react-router-dom";
 import "./App.css";
 
@@ -6,14 +6,15 @@ import Navbar from "./components/navbar/Navbar";
 import Footer from "./components/footer/Footer";
 
 import Home from "./pages/home/Home";
-import Projects from "./pages/projects/Projects";
-import Archive from "./pages/archive/Archive";
-import Information from "./pages/information/Information";
-import SampleProject from "./pages/sampleproject/SampleProject";
 
 import { AnimatePresence } from "framer-motion";
 
 import { LanguageProvider } from "./context/LanguageContext";
+
+const Projects = lazy(() => import("./pages/projects/Projects"));
+const Archive = lazy(() => import("./pages/archive/Archive"));
+const Information = lazy(() => import("./pages/information/Information"));
+const SampleProject = lazy(() => import("./pages/sampleproject/SampleProject"));
 
 function App() {
   const location = useLocation();
@@ -49,11 +50,11 @@ function App() {
       >
         <Routes location={location} key={location.pathname}>
           <Route index element={<Home />} />
-          <Route path="/projects" element={<Projects />} />
-          <Route path="/archive" element={<Archive />} />
-          <Route path="/information" element={<Information />} />
-          <Route path="/project/:id" element={<SampleProject />} />
-          <Route path="/sample-project" element={<SampleProject />} />
+          <Route path="/projects" element={<Suspense fallback={null}><Projects /></Suspense>} />
+          <Route path="/archive" element={<Suspense fallback={null}><Archive /></Suspense>} />
+          <Route path="/information" element={<Suspense fallback={null}><Information /></Suspense>} />
+          <Route path="/project/:id" element={<Suspense fallback={null}><SampleProject /></Suspense>} />
+          <Route path="/sample-project" element={<Suspense fallback={null}><SampleProject /></Suspense>} />
         </Routes>
       </AnimatePresence>
       {location.pathname !== "/projects" ? <Footer /> : null}

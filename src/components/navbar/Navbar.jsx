@@ -202,7 +202,13 @@ const Navbar = () => {
           >
             <Link to={item.url}>
               <div className="article-item-img">
-                <img src={item.img} alt={`Article Img ${index + 1}`} />
+                <img
+                  src={item.img}
+                  alt={`Article Img ${index + 1}`}
+                  loading="lazy"
+                  decoding="async"
+                  fetchPriority="low"
+                />
               </div>
               <div className="article-item-content">
                 <p id="article-item-name">{item.title}</p>

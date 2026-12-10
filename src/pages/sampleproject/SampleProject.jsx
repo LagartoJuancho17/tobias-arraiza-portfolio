@@ -1,6 +1,6 @@
 import { Link, useParams } from "react-router-dom";
 import { ReactLenis, useLenis } from "lenis/react";
-import { useEffect } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useLanguage } from "../../context/LanguageContext";
 
 import "./SampleProject.css";
@@ -8,6 +8,70 @@ import "./SampleProject.css";
 import Transition from "../../components/transition/Transition";
 
 import { projectsData } from "../../data/projects";
+
+const LazyVideo = ({ src, eager = false, width = 1280, height = 720 }) => {
+  const videoRef = useRef(null);
+  const [shouldLoad, setShouldLoad] = useState(eager);
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(() =>
+    typeof window !== "undefined"
+      ? window.matchMedia("(prefers-reduced-motion: reduce)").matches
+      : false
+  );
+
+  useEffect(() => {
+    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const onChange = (e) => setPrefersReducedMotion(e.matches);
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, []);
+
+  useEffect(() => {
+    const el = videoRef.current;
+    if (!el) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setShouldLoad(true);
+          if (!prefersReducedMotion && el.readyState >= 2) {
+            el.play().catch(() => {});
+          }
+        } else if (!el.paused) {
+          el.pause();
+        }
+      },
+      { rootMargin: "300px 0px" }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [prefersReducedMotion]);
+
+  useEffect(() => {
+    const el = videoRef.current;
+    if (!el || !shouldLoad) return;
+    if (prefersReducedMotion) {
+      el.pause();
+    } else {
+      el.play().catch(() => {});
+    }
+  }, [shouldLoad, prefersReducedMotion, src]);
+
+  return (
+    <video
+      ref={videoRef}
+      src={shouldLoad ? src : undefined}
+      width={width}
+      height={height}
+      loading={eager ? undefined : "lazy"}
+      preload={eager ? "auto" : shouldLoad ? "metadata" : "none"}
+      autoPlay={!prefersReducedMotion && shouldLoad}
+      loop
+      muted
+      playsInline
+    />
+  );
+};
 
 const SampleProject = () => {
   const { t, language } = useLanguage();
@@ -37,24 +101,24 @@ const SampleProject = () => {
   }, [id, lenis]);
 
   const isVideo = (src) => {
-    if (typeof src !== 'string') return false;
-    const videoExtensions = ['.mp4', '.mov', '.m4v', '.webm'];
-    return videoExtensions.some(ext => src.toLowerCase().endsWith(ext));
+    if (typeof src !== "string") return false;
+    const videoExtensions = [".mp4", ".mov", ".m4v", ".webm"];
+    return videoExtensions.some((ext) => src.toLowerCase().endsWith(ext));
   };
 
-  const renderMedia = (src, alt = "") => {
+  const renderMedia = (src, alt = "", { eager = false, width = 1280, height = 720 } = {}) => {
     if (isVideo(src)) {
-      return (
-        <video
-          src={src}
-          autoPlay
-          loop
-          muted
-          playsInline
-        />
-      );
+      return <LazyVideo key={src} src={src} eager={eager} width={width} height={height} />;
     }
-    return <img src={src} alt={alt} />;
+    return (
+      <img
+        src={src}
+        alt={alt}
+        loading={eager ? undefined : "lazy"}
+        fetchPriority={eager ? "high" : undefined}
+        decoding="async"
+      />
+    );
   };
 
   // Fallback to 'uttil' if no ID is provided or if id is not found
@@ -72,7 +136,11 @@ const SampleProject = () => {
       <div className="project">
         <div className="container">
           <div className="project-hero-img">
-            {renderMedia(project.images.heroVideo || project.images.hero, "Project Hero")}
+            {renderMedia(project.images.heroVideo || project.images.hero, "Project Hero", {
+              eager: true,
+              width: 1280,
+              height: 720,
+            })}
           </div>
 
           <div className="project-info">
@@ -138,20 +206,20 @@ const SampleProject = () => {
 
           <div className="project-imgs">
             <div className="img">
-              {renderMedia(project.images.img1)}
+              {renderMedia(project.images.img1, "", { width: 1500, height: 1200 })}
             </div>
 
             <div className="img">
-              {renderMedia(project.images.img4)}
+              {renderMedia(project.images.img4, "", { width: 1500, height: 1200 })}
             </div>
           </div>
           <div className="project-imgs">
             <div className="img">
-              {renderMedia(project.images.img3)}
+              {renderMedia(project.images.img3, "", { width: 1500, height: 1200 })}
             </div>
 
             <div className="img">
-              {renderMedia(project.images.img2)}
+              {renderMedia(project.images.img2, "", { width: 1500, height: 1200 })}
             </div>
           </div>
 

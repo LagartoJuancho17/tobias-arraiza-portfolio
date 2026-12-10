@@ -35,7 +35,7 @@ const Projects = () => {
       filtered = filtered.filter(p => p.category === activeCategory);
     }
 
-    const initialSet = Array(30)
+    const initialSet = Array(6)
       .fill()
       .flatMap((_, i) =>
         filtered.map((project, j) => ({
@@ -141,15 +141,21 @@ const Projects = () => {
         </div>
 
         <div className="container">
-          {projectList.map((project) => (
-            <div className="row" key={project.uniqueId}>
+          {projectList.map((project, index) => (
+            <div className={`row ${index >= 2 ? "row-deferred" : ""}`} key={project.uniqueId}>
               <div className="project-item">
                 <div className="project-img">
                   <Link to={`/project/${project.id}`}>
                     <div className="project-hover-overlay">
                       <span>{language === 'es' ? 'Ver Proyecto' : 'View Project'}</span>
                     </div>
-                    <img src={project.img} alt="" />
+                    <img
+                      src={project.img}
+                      alt={project.displayName}
+                      loading={index < 2 ? undefined : "lazy"}
+                      fetchPriority={index === 0 ? "high" : undefined}
+                      decoding="async"
+                    />
                   </Link>
                 </div>
                 <div className="project-details">

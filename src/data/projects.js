@@ -72,15 +72,15 @@ import longbowImagen4 from "../assets/projects/longbow/longbowimagen4.webp";
 // Post-It Wall Game Images & Videos
 import postItWallGamePortada from "../assets/projects/postItWallGame/postItWallGameportada.webp";
 import postItWallGameHero from "../assets/projects/postItWallGame/postItWallGamehero.mp4";
-import postItWallGameHero2 from "../assets/projects/postItWallGame/postItWallGamehero2.jpeg";
+import postItWallGameHero2 from "../assets/projects/postItWallGame/postItWallGamehero2.webp";
 import postItWallGameHero3 from "../assets/projects/postItWallGame/postItWallGamehero3.mp4";
-import postItWallGameImagen1 from "../assets/projects/postItWallGame/postItWallGameimagen1.jpeg";
-import postItWallGameImagen2 from "../assets/projects/postItWallGame/postItWallGameimagen2.jpeg";
-import postItWallGameImagen3 from "../assets/projects/postItWallGame/postItWallGameimagen3.jpeg";
-import postItWallGameImagen4 from "../assets/projects/postItWallGame/postItWallGameimagen4.jpeg";
+import postItWallGameImagen1 from "../assets/projects/postItWallGame/postItWallGameimagen1.webp";
+import postItWallGameImagen2 from "../assets/projects/postItWallGame/postItWallGameimagen2.webp";
+import postItWallGameImagen3 from "../assets/projects/postItWallGame/postItWallGameimagen3.webp";
+import postItWallGameImagen4 from "../assets/projects/postItWallGame/postItWallGameimagen4.webp";
 
 // Star Wars Web (Drillot Wars) Images & Videos
-import starWarsWebPortada from "../assets/projects/starWarsWeb/starWarsWebportada.png";
+import starWarsWebPortada from "../assets/projects/starWarsWeb/starWarsWebportada.webp";
 import starWarsWebHero from "../assets/projects/starWarsWeb/starWarsWebhero.mp4";
 import starWarsWebHero2 from "../assets/projects/starWarsWeb/starWarsWebhero2.mp4";
 import starWarsWebHero3 from "../assets/projects/starWarsWeb/starWarsWebhero3.mp4";
@@ -90,7 +90,7 @@ import starWarsWebImagen3 from "../assets/projects/starWarsWeb/starWarsWebimagen
 import starWarsWebImagen4 from "../assets/projects/starWarsWeb/starWarsWebimagen4.webp";
 
 // COLAB Streaming Images & Videos
-import colabPortada from "../assets/projects/colab/colabportada.png";
+import colabPortada from "../assets/projects/colab/colabportada.webp";
 import colabHero from "../assets/projects/colab/colabhero.mp4";
 import colabHero2 from "../assets/projects/colab/colabhero2.mp4";
 import colabHero3 from "../assets/projects/colab/colabhero3.mp4";
