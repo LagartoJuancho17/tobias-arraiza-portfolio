@@ -181,7 +181,7 @@ export const projectsData = [
     id: "colab",
     year: "2026",
     client: "COLAB Streaming | UMAI",
-    studio: "Tobias Arraiza",
+    studio: "Tobias Arraiza ~ Lola Mazza ~ Mia Carini",
     role: "Brand Identity, Campaign & Environmental Design",
     category: "Branding",
     title: {
