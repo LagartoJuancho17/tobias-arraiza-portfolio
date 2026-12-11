@@ -11,6 +11,7 @@ import {
   tecnologiasWeb,
   tecnologiasExtra,
   tecnologiasIA,
+  tecnologiasGenIA,
   education,
   experience,
 } from "./info";
@@ -117,6 +118,17 @@ const Information = () => {
                 <div className="divider"></div>
                 <ul>
                   {tecnologiasIA.map((item) => (
+                    <li key={item.id}>&#x2192; {item.text}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+            <div className="col">
+              <div className="tecnologiasGenIA">
+                <p>{t.information.genAiTech}</p>
+                <div className="divider"></div>
+                <ul>
+                  {tecnologiasGenIA.map((item) => (
                     <li key={item.id}>&#x2192; {item.text}</li>
                   ))}
                 </ul>

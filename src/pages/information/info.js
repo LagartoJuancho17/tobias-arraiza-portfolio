@@ -39,6 +39,13 @@ export const tecnologiasWeb = [
   { id: 13, text: "WordPress" },
   { id: 14, text: "Elementor" },
   { id: 15, text: "HubSpot" },
+  { id: 16, text: "SQL" },
+  { id: 17, text: "PostgreSQL" },
+  { id: 18, text: "Docker" },
+  { id: 19, text: "Vercel" },
+  { id: 20, text: "Playwright" },
+  { id: 21, text: "Vitest" },
+  { id: 22, text: "Webflow" },
 ];
 
 export const tecnologiasExtra = [
@@ -50,6 +57,16 @@ export const tecnologiasExtra = [
   { id: 6, text: "Framer" },
   { id: 7, text: "CapCut" },
   { id: 8, text: "Google Slides" },
+  { id: 9, text: "InDesign" },
+  { id: 10, text: "Lightroom" },
+  { id: 11, text: "Canva" },
+  { id: 12, text: "DaVinci Resolve" },
+  { id: 13, text: "Maze" },
+  { id: 14, text: "Hotjar" },
+  { id: 15, text: "Meta Ads" },
+  { id: 16, text: "Google Analytics 4" },
+  { id: 17, text: "Notion" },
+  { id: 18, text: "Jira" },
 ];
 
 export const tecnologiasIA = [
@@ -60,8 +77,27 @@ export const tecnologiasIA = [
   { id: 5, text: "Claude Code" },
   { id: 6, text: "Codex" },
   { id: 7, text: "Gemini" },
+  { id: 8, text: "Make" },
+  { id: 9, text: "Zapier" },
+  { id: 10, text: "Power Automate" },
+  { id: 11, text: "OpenAI API" },
+  { id: 12, text: "Anthropic API" },
+  { id: 13, text: "RAG" },
+  { id: 14, text: "MCP" },
 ];
 
+
+export const tecnologiasGenIA = [
+  { id: 1, text: "Midjourney" },
+  { id: 2, text: "Runway" },
+  { id: 3, text: "Kling" },
+  { id: 4, text: "Veo" },
+  { id: 5, text: "Higgsfield" },
+  { id: 6, text: "ElevenLabs" },
+  { id: 7, text: "Figma Make" },
+  { id: 8, text: "v0" },
+  { id: 9, text: "Lovable" },
+];
 
 export const education = [
   {

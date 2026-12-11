@@ -19,6 +19,7 @@ export const translations = {
             webTech: "Tecnologías Web",
             extraTech: "Tecnologías Extra",
             aiTech: "Automatización e IA",
+            genAiTech: "IA generativa",
         },
         sampleProject: {
             client: "Cliente",
@@ -56,6 +57,7 @@ export const translations = {
             webTech: "Web Technologies",
             extraTech: "Extra Technologies",
             aiTech: "Automation & AI",
+            genAiTech: "Generative AI",
         },
         sampleProject: {
             client: "Client",
