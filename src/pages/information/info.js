@@ -36,6 +36,9 @@ export const tecnologiasWeb = [
   { id: 10, text: "SwiftUI" },
   { id: 11, text: "Supabase" },
   { id: 12, text: "Firebase" },
+  { id: 13, text: "WordPress" },
+  { id: 14, text: "Elementor" },
+  { id: 15, text: "HubSpot" },
 ];
 
 export const tecnologiasExtra = [
@@ -45,6 +48,8 @@ export const tecnologiasExtra = [
   { id: 4, text: "Photoshop" },
   { id: 5, text: "Figma" },
   { id: 6, text: "Framer" },
+  { id: 7, text: "CapCut" },
+  { id: 8, text: "Google Slides" },
 ];
 
 export const tecnologiasIA = [
@@ -54,6 +59,7 @@ export const tecnologiasIA = [
   { id: 4, text: "Apps Script" },
   { id: 5, text: "Claude Code" },
   { id: 6, text: "Codex" },
+  { id: 7, text: "Gemini" },
 ];
 
 
