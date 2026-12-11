@@ -142,7 +142,7 @@
 @media (max-width: 900px) {
   .toggle-filters-btn {
     position: sticky;
-    top: 6.5em; /* Just below Navbar */
+    top: 7.2em; /* Just below Navbar */
     left: 1.5em;
     width: fit-content;
     padding: 0.6em 1em;
@@ -154,7 +154,7 @@
 
   .filters-wrapper {
     position: fixed;
-    top: 10em;
+    top: 10.5em;
     left: 1.5em;
     width: calc(100% - 3em);
     opacity: 0;

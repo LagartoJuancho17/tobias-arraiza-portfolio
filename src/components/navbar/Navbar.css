@@ -150,7 +150,8 @@
 
 @media (max-width: 900px) {
   .navbar {
-    padding: 1em;
+    padding: 1.4em 1.5em;
+    min-height: 76px;
   }
 
   .nav-links {
@@ -305,10 +306,17 @@
     font-weight: 500;
   }
 
+  .nav-logo a,
+  .menu-logo a {
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+
   .mobile-controls {
     display: flex;
     align-items: center;
-    gap: 1.5em;
+    gap: 1.25em;
   }
 
   .mobile-lang {
@@ -317,7 +325,8 @@
   }
 
   .mobile-lang span {
-    font-size: 13px;
+    font-size: 16px;
+    padding: 4px 2px;
     cursor: pointer;
   }
 
@@ -329,6 +338,15 @@
 
   .menu-open {
     display: block;
+    padding: 0.55em 1.15em;
+    background-color: rgba(255, 255, 255, 0.125);
+    border-radius: 2em;
+  }
+
+  .menu-open p,
+  .menu-close p {
+    font-size: 16px;
+    font-weight: 500;
   }
 
   .navbar {
