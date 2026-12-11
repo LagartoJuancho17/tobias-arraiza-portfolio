@@ -25,10 +25,17 @@ export const recognition = [
 
 export const tecnologiasWeb = [
   { id: 1, text: "React" },
-  { id: 2, text: "GSAP" },
-  { id: 3, text: "Tailwind" },
-  { id: 4, text: "TypeScript" },
-  { id: 5, text: "JavaScript" },
+  { id: 2, text: "Next.js" },
+  { id: 3, text: "TypeScript" },
+  { id: 4, text: "JavaScript" },
+  { id: 5, text: "Node.js" },
+  { id: 6, text: "Python" },
+  { id: 7, text: "Tailwind" },
+  { id: 8, text: "GSAP" },
+  { id: 9, text: "Three.js" },
+  { id: 10, text: "SwiftUI" },
+  { id: 11, text: "Supabase" },
+  { id: 12, text: "Firebase" },
 ];
 
 export const tecnologiasExtra = [
@@ -38,6 +45,15 @@ export const tecnologiasExtra = [
   { id: 4, text: "Photoshop" },
   { id: 5, text: "Figma" },
   { id: 6, text: "Framer" },
+];
+
+export const tecnologiasIA = [
+  { id: 1, text: "n8n" },
+  { id: 2, text: "REST APIs" },
+  { id: 3, text: "WhatsApp API" },
+  { id: 4, text: "Apps Script" },
+  { id: 5, text: "Claude Code" },
+  { id: 6, text: "Codex" },
 ];
 
 

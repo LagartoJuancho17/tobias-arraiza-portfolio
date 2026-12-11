@@ -18,6 +18,7 @@ export const translations = {
             connect: "Conectemos!",
             webTech: "Tecnologías Web",
             extraTech: "Tecnologías Extra",
+            aiTech: "Automatización e IA",
         },
         sampleProject: {
             client: "Cliente",
@@ -54,6 +55,7 @@ export const translations = {
             connect: "Let's Connect!",
             webTech: "Web Technologies",
             extraTech: "Extra Technologies",
+            aiTech: "Automation & AI",
         },
         sampleProject: {
             client: "Client",
