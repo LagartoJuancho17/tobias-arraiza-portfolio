@@ -196,6 +196,14 @@ export const projectsData = [
       es: "El sistema se despliega de manera coherente en cuatro ejes: identidad global y sub-marcas, aplicaciones impresas y vía pública (volantes, tríptico, aviso de prensa, afiches, valla y merchandising), diseño de un stand modular de 12 m² concebido como un set abierto al público, y campaña en medios digitales (X, Facebook, Instagram, piezas audiovisuales y landing page).",
       en: "The visual system spans four cohesive pillars: global identity and show sub-brands, print and out-of-home applications (flyers, trifold brochure, press ad, posters, billboard, and merchandise), a 12 m² modular exhibition stand designed as an open-to-the-public broadcast set, and a full digital campaign across X, Facebook, Instagram, motion assets, and a dedicated landing page.",
     },
+    myRole: {
+      es: "Dirección visual del sistema de marca, diseño de sub-marcas, piezas digitales, motion graphics y desarrollo de la landing page.",
+      en: "Visual direction of the brand system, sub-brand design, digital assets, motion graphics, and landing page development.",
+    },
+    outcome: {
+      es: "Identidad unificada para 4 programas, 8 aplicaciones impresas, stand modular de 12 m² y ecosistema digital listo para lanzamiento.",
+      en: "Unified identity across 4 shows, 8 print applications, a 12 m² modular stand, and a launch-ready digital ecosystem.",
+    },
     subInfo: {
       branding: { es: "Identidad Global", en: "Brand Identity" },
       uiux: { es: "Campaña & Digital", en: "Campaign & Digital" },
@@ -382,6 +390,14 @@ export const projectsData = [
         es: "Uno de los aspectos más innovadores fue la incorporación de inputs no convencionales: sensores de movimiento, variaciones de luz, sonido ambiente o presión física reemplazaron al joystick o teclado tradicional. Esto permitió ampliar la noción de control y repensar la relación entre usuario y sistema, priorizando una experiencia más intuitiva, física y performática.\n\n El resultado fue una instalación interactiva que combina tecnología, diseño y experimentación, transformando el mapping en una plataforma lúdica donde la arquitectura, la proyección y el cuerpo dialogan en un mismo ecosistema digital.",
         en: "One of the most innovative aspects was the incorporation of unconventional inputs: motion sensors, light variations, ambient sound or physical pressure replaced the traditional joystick or keyboard. This allowed us to expand the notion of control and rethink the relationship between user and system, prioritizing a more intuitive, physical and performative experience.\n\n The result was an interactive installation that combines technology, design and experimentation, transforming mapping into a playful platform where architecture, projection and the body dialogue within the same digital ecosystem.",
     },
+    myRole: {
+        es: "Programación de la interacción, calibración del projection mapping e integración de visuales reactivos en tiempo real.",
+        en: "Interaction programming, projection mapping calibration, and real-time reactive visuals integration.",
+    },
+    outcome: {
+        es: "Instalación interactiva exhibida en UMAI, jugada en vivo por el público mediante inputs físicos sin controles tradicionales.",
+        en: "Interactive installation exhibited at UMAI, played live by visitors using physical inputs instead of traditional controllers.",
+    },
     subInfo: {
         branding: { es: "Mapping", en: "Mapping" },
         uiux: { es: "Instalación", en: "Installation" },
@@ -416,6 +432,14 @@ export const projectsData = [
     description2: {
         es: "El proyecto se centró en preservar y difundir la memoria histórica a través de un formato audiovisual. Se trabajó intensamente en la edición de videos para asegurar la mejor calidad posible del material documental, resaltando la emotividad y la fuerza de los testimonios.",
         en: "The project focused on preserving and disseminating historical memory through an audiovisual format. We worked intensively on video editing to ensure the best possible quality of the documentary material, highlighting the emotionality and strength of the testimonies.",
+    },
+    myRole: {
+        es: "Edición audiovisual, montaje narrativo y postproducción de testimonios y material de archivo histórico.",
+        en: "Video editing, narrative assembly, and post-production of interviews and historical archival footage.",
+    },
+    outcome: {
+        es: "Pieza documental finalizada junto a CGT y Madres de Plaza de Mayo, optimizada para proyección y difusión digital.",
+        en: "Completed documentary piece in collaboration with CGT and Mothers of Plaza de Mayo, mastered for screening and digital release.",
     },
     subInfo: {
         branding: { es: "Video", en: "Video" },

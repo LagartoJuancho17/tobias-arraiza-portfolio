@@ -32,7 +32,7 @@
 }
 
 .archive-preview-overlay span {
-  font-family: 'Notch Grotesk';
+  font-family: "Notch Grotesk", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
   color: #fff;
   font-size: 1em;
   font-weight: 100;

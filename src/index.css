@@ -6,29 +6,44 @@
 @font-face {
   font-family: "Notch Grotesk";
   font-weight: 300;
+  font-style: normal;
   font-display: swap;
-  src: url("./assets/fonts/NotchGrotesk-Light.ttf") format("truetype");
+  src: url("./assets/fonts/NotchGrotesk-Light.woff2") format("woff2"),
+       url("./assets/fonts/NotchGrotesk-Light.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Notch Grotesk";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("./assets/fonts/NotchGrotesk-Regular.woff2") format("woff2"),
+       url("./assets/fonts/NotchGrotesk-Regular.ttf") format("truetype");
 }
 
 @font-face {
   font-family: "Notch Grotesk";
   font-weight: 500;
+  font-style: normal;
   font-display: swap;
-  src: url("./assets/fonts/NotchGrotesk-Regular.ttf") format("truetype");
+  src: url("./assets/fonts/NotchGrotesk-Regular.woff2") format("woff2"),
+       url("./assets/fonts/NotchGrotesk-Regular.ttf") format("truetype");
 }
 
 @font-face {
   font-family: "Notch Grotesk";
   font-weight: 700;
+  font-style: normal;
   font-display: swap;
-  src: url("./assets/fonts/NotchGrotesk-Bold.ttf") format("truetype");
+  src: url("./assets/fonts/NotchGrotesk-Bold.woff2") format("woff2"),
+       url("./assets/fonts/NotchGrotesk-Bold.ttf") format("truetype");
 }
 
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: "Notch Grotesk";
+  font-family: "Notch Grotesk", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
 }
 
 ::-webkit-scrollbar {

@@ -57,7 +57,15 @@ function App() {
           <Route path="/sample-project" element={<Suspense fallback={null}><SampleProject /></Suspense>} />
         </Routes>
       </AnimatePresence>
-      {location.pathname !== "/projects" ? <Footer /> : null}
+      {location.pathname !== "/projects" ? (
+        <Footer
+          isStatic={
+            location.pathname === "/information" ||
+            location.pathname.startsWith("/project/") ||
+            location.pathname === "/sample-project"
+          }
+        />
+      ) : null}
     </LanguageProvider>
   );
 }

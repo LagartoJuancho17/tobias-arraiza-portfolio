@@ -71,6 +71,36 @@
   white-space: pre-wrap;
 }
 
+.project-highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25em;
+  margin: 2em 0;
+  padding: 1.5em 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.project-highlight-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35em;
+}
+
+.project-highlight-item .highlight-label {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #d8ff00;
+  font-weight: 500;
+}
+
+.project-copy .col .project-highlight-item p {
+  font-size: 18px;
+  line-height: 1.35;
+  opacity: 0.92;
+}
+
 .project-sub-info {
   display: flex;
   gap: 1em;

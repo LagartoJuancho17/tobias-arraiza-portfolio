@@ -171,6 +171,27 @@ const SampleProject = () => {
                 {project.description1[language]}
               </p>
 
+              {(project.myRole || project.outcome) && (
+                <div className="project-highlights">
+                  {project.myRole && (
+                    <div className="project-highlight-item">
+                      <span className="highlight-label">
+                        {language === "es" ? "Mi rol" : "My Role"} &#x2192;
+                      </span>
+                      <p>{project.myRole[language]}</p>
+                    </div>
+                  )}
+                  {project.outcome && (
+                    <div className="project-highlight-item">
+                      <span className="highlight-label">
+                        {language === "es" ? "Resultado" : "Outcome"} &#x2192;
+                      </span>
+                      <p>{project.outcome[language]}</p>
+                    </div>
+                  )}
+                </div>
+              )}
+
               <div className="project-sub-info">
                 <div className="sub-col">
                   <span>{project.subInfo.branding[language]}</span>

@@ -141,8 +141,8 @@ const Navbar = () => {
               <a href="https://www.behance.net/tobiasarraiza17" target="_blank" rel="noopener noreferrer">Behance &#8599;</a>
             </div>
             <div className="menu-info-col">
-              <p>tobiasarraiza17@gmail.com</p>
-              <p>2342 232 343</p>
+              <a href="mailto:tobiasarraiza17@gmail.com">tobiasarraiza17@gmail.com</a>
+              <a href="tel:+5491138032652">+54 9 11 38032652</a>
             </div>
           </div>
         </div>
@@ -187,41 +187,43 @@ const Navbar = () => {
         </div>
       </div>
 
-      <div
-        className={`nav-external-links ${isActive ? "active" : ""}`}
-        onClick={handleArticleClick}
-      >
-        <div className="news-header">
-          <p>{t.navbar.news}</p>
-        </div>
-        {articleItems.map((item, index) => (
-          <div
-            className="article-item"
-            id={`article-item-${index + 1}`}
-            key={index}
-          >
-            <Link to={item.url}>
-              <div className="article-item-img">
-                <img
-                  src={item.img}
-                  alt={`Article Img ${index + 1}`}
-                  loading="lazy"
-                  decoding="async"
-                  fetchPriority="low"
-                />
-              </div>
-              <div className="article-item-content">
-                <p id="article-item-name">{item.title}</p>
-                <p id="article-item-copy">{item.subTitle}</p>
-              </div>
-            </Link>
+      {location.pathname === "/" && (
+        <div
+          className={`nav-external-links ${isActive ? "active" : ""}`}
+          onClick={handleArticleClick}
+        >
+          <div className="news-header">
+            <p>{t.navbar.news}</p>
           </div>
-        ))}
+          {articleItems.map((item, index) => (
+            <div
+              className="article-item"
+              id={`article-item-${index + 1}`}
+              key={index}
+            >
+              <Link to={item.url}>
+                <div className="article-item-img">
+                  <img
+                    src={item.img}
+                    alt={`Article Img ${index + 1}`}
+                    loading="lazy"
+                    decoding="async"
+                    fetchPriority="low"
+                  />
+                </div>
+                <div className="article-item-content">
+                  <p id="article-item-name">{item.title}</p>
+                  <p id="article-item-copy">{item.subTitle}</p>
+                </div>
+              </Link>
+            </div>
+          ))}
 
-        <div className="toggle-articles" onClick={handleShowLessClick}>
-          <button className="btn">{t.navbar.showLess}</button>
+          <div className="toggle-articles" onClick={handleShowLessClick}>
+            <button className="btn">{t.navbar.showLess}</button>
+          </div>
         </div>
-      </div>
+      )}
     </div>
   );
 };

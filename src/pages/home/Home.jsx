@@ -55,13 +55,13 @@ const Home = () => {
 
 
           <div className="line">
-            <Link
+            <a
               id="hero-link-01"
-              to="mailto:tobiasarraiza17@gmail.webp"
+              href="mailto:tobiasarraiza17@gmail.com"
               className="word fancy"
             >
               &#x2192;Email
-            </Link>
+            </a>
 
             <Link
               id="hero-link-02"
