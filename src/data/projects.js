@@ -99,9 +99,112 @@ import colabImagen2 from "../assets/projects/colab/colabimagen2.webp";
 import colabImagen3 from "../assets/projects/colab/colabimagen3.webp";
 import colabImagen4 from "../assets/projects/colab/colabimagen4.webp";
 
+// Drillot AI Studio Images & Videos
+import drillotAiStudioPortada from "../assets/projects/drillotAiStudio/drillotAiStudioportada.webp";
+import drillotAiStudioHero from "../assets/projects/drillotAiStudio/drillotAiStudiohero.mp4";
+import drillotAiStudioHero2 from "../assets/projects/drillotAiStudio/drillotAiStudiohero2.mp4";
+import drillotAiStudioHero3 from "../assets/projects/drillotAiStudio/drillotAiStudiohero3.mp4";
+import drillotAiStudioImagen1 from "../assets/projects/drillotAiStudio/drillotAiStudioimagen1.webp";
+import drillotAiStudioImagen2 from "../assets/projects/drillotAiStudio/drillotAiStudioimagen2.webp";
+import drillotAiStudioImagen3 from "../assets/projects/drillotAiStudio/drillotAiStudioimagen3.webp";
+import drillotAiStudioImagen4 from "../assets/projects/drillotAiStudio/drillotAiStudioimagen4.webp";
+
+// SiezaGym Images
+import siezaGymPortada from "../assets/projects/siezaGym/siezaGymportada.webp";
+import siezaGymHero from "../assets/projects/siezaGym/siezaGymhero.webp";
+import siezaGymHero2 from "../assets/projects/siezaGym/siezaGymhero2.webp";
+import siezaGymHero3 from "../assets/projects/siezaGym/siezaGymhero3.webp";
+import siezaGymImagen1 from "../assets/projects/siezaGym/siezaGymimagen1.webp";
+import siezaGymImagen2 from "../assets/projects/siezaGym/siezaGymimagen2.webp";
+import siezaGymImagen3 from "../assets/projects/siezaGym/siezaGymimagen3.webp";
+import siezaGymImagen4 from "../assets/projects/siezaGym/siezaGymimagen4.webp";
+
 // KAHA GYM GESTOR
 
 export const projectsData = [
+  {
+    id: "sieza-gym",
+    year: "2026",
+    client: "SiezaGym",
+    studio: "Tobias Arraiza",
+    role: "Product Design, Brand Identity & Multiplatform Development",
+    category: "UX/UI",
+    title: {
+      es: "SiezaGym - Plataforma de Entrenamiento Web & Mobile",
+      en: "SiezaGym - Multiplatform Gym Training App",
+    },
+    description1: {
+      es: "SiezaGym es una plataforma integral de entrenamiento de fuerza e hipertrofia diseñada para atletas y entrenadores, combinando una aplicación web (Next.js) con apps nativas para iPhone (SwiftUI) y Android (Kotlin) sincronizadas en tiempo real sobre la misma base de datos en Firestore. Nace para reemplazar notas dispersas, planillas y mensajes sueltos por un solo espacio claro donde la rutina del día, el registro serie por serie y el progreso conviven sin fricción.",
+      en: "SiezaGym is a comprehensive strength and hypertrophy training platform built for athletes and coaches, combining a modern web application (Next.js) with native iOS (SwiftUI) and Android (Kotlin) apps synced in real time over a shared Firestore backend. It replaces scattered notes, spreadsheets, and chat messages with a single focused workspace where daily routines, live set logging, and progress analytics live seamlessly together.",
+    },
+    description2: {
+      es: "El sistema articula tres experiencias dedicadas —Alumno, Entrenador y Administrador— bajo una identidad visual propia con estética oscura y acento Brasa (#FF4500). Incluye creador de rutinas con prescripción por series y drag-and-drop, entrenamiento en vivo con temporizador de descanso, Dynamic Island y widgets nativos, integración con Apple Salud, panel de coach con códigos de invitación y analíticas de volumen semanal, impacto muscular y evolución de 1RM.",
+      en: "The system brings together three dedicated experiences—Athlete, Coach, and Admin—under a bold dark visual identity anchored by its signature Brasa orange (#FF4500) accent. Key features include a drag-and-drop routine builder with per-set prescriptions, live workout mode with rest timers, Dynamic Island Live Activities and home screen widgets, Apple Health integration, a coach workspace with invite codes, and analytics covering weekly volume, muscle impact, and 1RM progression.",
+    },
+    myRole: {
+      es: "Diseño de marca y sistema visual (Noche, Brasa y Plata), arquitectura UX/UI multiplataforma y desarrollo completo en Web (Next.js + Firebase), iOS (SwiftUI) y Android (Kotlin).",
+      en: "Brand identity and visual system (Noche, Brasa & Plata), multiplatform UX/UI architecture, and full-stack/mobile development across Web (Next.js + Firebase), iOS (SwiftUI), and Android (Kotlin).",
+    },
+    outcome: {
+      es: "Ecosistema en producción en 3 plataformas sincronizadas en tiempo real, con más de 890 tests automatizados, widgets nativos, panel de entrenador y analíticas completas de entrenamiento.",
+      en: "Production-ready ecosystem across 3 real-time synced platforms, backed by 890+ automated tests, native widgets, a dedicated coach workspace, and full training analytics.",
+    },
+    subInfo: {
+      branding: { es: "Identidad & UI/UX", en: "Branding & UI/UX" },
+      uiux: { es: "Web · iOS · Android", en: "Web · iOS · Android" },
+      development: { es: "Desarrollo Full-Stack", en: "Full-Stack Development" },
+    },
+    link: "https://sieza-gym.vercel.app/",
+    linkText: {
+      es: "Visitar App",
+      en: "Visit App",
+    },
+    images: {
+      hero: siezaGymHero,
+      hero2: siezaGymHero2,
+      hero3: siezaGymHero3,
+      img1: siezaGymImagen1,
+      img2: siezaGymImagen2,
+      img3: siezaGymImagen3,
+      img4: siezaGymImagen4,
+    },
+    thumbnail: siezaGymPortada,
+  },
+  {
+    id: "drillot-ai-studio",
+    year: "2026",
+    client: "Drillot Studio",
+    studio: "Tobias Arraiza",
+    role: "Creative Direction, AI Generation & Web Development",
+    category: "UX/UI",
+    title: {
+      es: "Drillot Studio - AI Creative Playground",
+      en: "Drillot Studio - AI Creative Playground",
+    },
+    description1: {
+      es: "Drillot Studio es un laboratorio y playground web dedicado a la generación de contenido de imagen y video con inteligencia artificial. Concebido como un espacio vivo para experimentar, curar y publicar piezas visuales, pruebas de dirección de arte y conceptos creativos en distintos estilos.",
+      en: "Drillot Studio is a web playground and creative lab dedicated to AI-generated image and video content. Designed as a living space to experiment, curate, and publish visual pieces, art direction studies, and creative concepts across diverse aesthetics.",
+    },
+    description2: {
+      es: "La plataforma combina una interfaz editorial minimalista con tres modos de navegación interactivos (Vertical, Horizontal y Grid), permitiendo recorrer cada serie de imágenes y videos con fluidez en desktop, tablet y mobile. Un archivo en constante evolución pensado para compartir procesos, ideas y exploraciones con IA.",
+      en: "The platform pairs a minimalist editorial interface with three interactive viewing modes (Vertical, Horizontal, and Grid), enabling smooth exploration of each image and video series across desktop, tablet, and mobile. An ever-evolving archive built to share processes, ideas, and AI visual experiments.",
+    },
+    subInfo: {
+      branding: { es: "IA Generativa", en: "Generative AI" },
+      uiux: { es: "Diseño UI/UX", en: "UI/UX Design" },
+      development: { es: "Desarrollo Web", en: "Web Development" },
+    },
+    images: {
+      hero: drillotAiStudioHero,
+      hero2: drillotAiStudioHero2,
+      hero3: drillotAiStudioHero3,
+      img1: drillotAiStudioImagen1,
+      img2: drillotAiStudioImagen2,
+      img3: drillotAiStudioImagen3,
+      img4: drillotAiStudioImagen4,
+    },
+    thumbnail: drillotAiStudioPortada,
+  },
   {
     id: "post-it-wall-game",
     year: "2026",
