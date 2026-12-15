@@ -119,9 +119,67 @@ import siezaGymImagen2 from "../assets/projects/siezaGym/siezaGymimagen2.webp";
 import siezaGymImagen3 from "../assets/projects/siezaGym/siezaGymimagen3.webp";
 import siezaGymImagen4 from "../assets/projects/siezaGym/siezaGymimagen4.webp";
 
+// Nothing Phone (3a) Interactive 3D Showcase Images & Videos
+import nothingPhone3aPortada from "../assets/projects/nothingPhone3a/nothingPhone3aportada.webp";
+import nothingPhone3aHero from "../assets/projects/nothingPhone3a/nothingPhone3ahero.mp4";
+import nothingPhone3aHero2 from "../assets/projects/nothingPhone3a/nothingPhone3ahero2.mp4";
+import nothingPhone3aHero3 from "../assets/projects/nothingPhone3a/nothingPhone3ahero3.mp4";
+import nothingPhone3aImagen1 from "../assets/projects/nothingPhone3a/nothingPhone3aimagen1.webp";
+import nothingPhone3aImagen2 from "../assets/projects/nothingPhone3a/nothingPhone3aimagen2.webp";
+import nothingPhone3aImagen3 from "../assets/projects/nothingPhone3a/nothingPhone3aimagen3.webp";
+import nothingPhone3aImagen4 from "../assets/projects/nothingPhone3a/nothingPhone3aimagen4.webp";
+
 // KAHA GYM GESTOR
 
 export const projectsData = [
+  {
+    id: "nothing-phone-3a-showcase",
+    year: "2026",
+    client: "Nothing (Concept Showcase)",
+    studio: "Tobias Arraiza",
+    role: "Creative Direction, 3D WebGL & Frontend Development",
+    category: "UX/UI",
+    title: {
+      es: "Nothing Phone (3a) - Experiencia Interactiva 3D",
+      en: "Nothing Phone (3a) - Interactive 3D Product Showcase",
+    },
+    description1: {
+      es: "Experiencia web interactiva en 3D diseñada para presentar el Nothing Phone (3a) y sus tres variantes oficiales (Black, White y Blue). Combina modelos GLB descompuestos en piezas independientes con coreografía de scroll en tiempo real, despiece lateral de hardware, iluminación de estudio WebGL y modo 3D Lab para inspeccionar libremente cada componente interno.",
+      en: "An interactive 3D web experience built to showcase the Nothing Phone (3a) across its three official colorways (Black, White, and Blue). It pairs multi-mesh GLB models with real-time scroll choreography, lateral hardware explosion, WebGL studio lighting, and a 3D Lab mode to freely inspect every internal component.",
+    },
+    description2: {
+      es: "Desarrollado con Three.js, GSAP ScrollTrigger y Lenis, integra tipografía LED dot-matrix interactiva en Canvas, secciones de video de campaña a pantalla completa, carrusel horizontal fijado por scroll, grilla Bento y un sistema modular de especificaciones oficiales en grillas variadas (2×2, 3×2 y 3×3) con despliegue al hacer clic.",
+      en: "Built with Three.js, GSAP ScrollTrigger, and Lenis, the showcase features a live interactive LED dot-matrix Canvas display, fullscreen campaign video sections, a scroll-pinned horizontal editorial carousel, a Bento gallery, and a modular official specifications grid (2×2, 3×2, and 3×3) with click-to-expand cards.",
+    },
+    myRole: {
+      es: "Dirección creativa, separación y optimización de modelos 3D (.glb) y multimedia, diseño UI/UX editorial y desarrollo frontend interactivo con Three.js, GSAP ScrollTrigger y Lenis.",
+      en: "Creative direction, 3D model (.glb) mesh separation and media optimization, editorial UI/UX design, and interactive frontend engineering with Three.js, GSAP ScrollTrigger, and Lenis.",
+    },
+    outcome: {
+      es: "Showcase interactivo desplegado en producción con 3 variantes 3D en tiempo real, despiece guiado por scroll, animaciones fluidas a 60 fps y assets optimizados para carga rápida.",
+      en: "Production-deployed interactive showcase featuring 3 real-time 3D variants, scroll-driven hardware teardown, smooth 60 fps motion, and optimized assets for fast loading.",
+    },
+    subInfo: {
+      branding: { es: "Dirección Creativa & 3D", en: "Creative Direction & 3D" },
+      uiux: { es: "Diseño UI/UX Editorial", en: "Editorial UI/UX Design" },
+      development: { es: "Three.js · GSAP · Vite", en: "Three.js · GSAP · Vite" },
+    },
+    link: "https://nothing-phone-3a-showcase.vercel.app/",
+    linkText: {
+      es: "Visitar Showcase 3D",
+      en: "Visit 3D Showcase",
+    },
+    images: {
+      hero: nothingPhone3aHero,
+      hero2: nothingPhone3aHero2,
+      hero3: nothingPhone3aHero3,
+      img1: nothingPhone3aImagen1,
+      img2: nothingPhone3aImagen2,
+      img3: nothingPhone3aImagen3,
+      img4: nothingPhone3aImagen4,
+    },
+    thumbnail: nothingPhone3aPortada,
+  },
   {
     id: "sieza-gym",
     year: "2026",
