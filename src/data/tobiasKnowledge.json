@@ -6,7 +6,7 @@
       "en": "Multimedia Designer, UX/UI Designer & Creative Frontend Developer"
     },
     "location": "CABA, Buenos Aires, Argentina",
-    "languages": ["Español (nativo)", "Inglés (profesional / trabajo remoto)"],
+    "languages": ["Español (nativo)", "Inglés (C1 avanzado)"],
     "availability": {
       "es": "Disponible para puestos remotos, híbridos en CABA y proyectos freelance end-to-end.",
       "en": "Available for remote roles, hybrid roles in Buenos Aires, and end-to-end freelance projects."
@@ -397,6 +397,20 @@
       "citations": [
         { "label": { "es": "Información", "en": "Information" }, "path": "/information" },
         { "label": { "es": "Inicio · Links de contacto", "en": "Home · Contact links" }, "path": "/" }
+      ]
+    },
+    {
+      "id": "languages",
+      "keywords": [
+        "ingles", "nivel de ingles", "idiomas", "idioma", "english",
+        "english level", "languages", "bilingue", "bilingual"
+      ],
+      "answer": {
+        "es": "Hablo español nativo e inglés nivel C1 avanzado. Ya trabajé de forma remota en inglés para equipos en EE.UU. (Spin Two), así que me manejo con fluidez en reuniones, documentación y comunicación diaria.",
+        "en": "I'm a native Spanish speaker with an advanced C1 English level. I've already worked remotely in English with US teams (Spin Two), so I'm comfortable handling meetings, documentation, and day-to-day collaboration."
+      },
+      "citations": [
+        { "label": { "es": "Información · Experiencia", "en": "Information · Experience" }, "path": "/information" }
       ]
     },
     {
