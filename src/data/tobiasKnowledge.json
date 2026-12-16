@@ -1,0 +1,435 @@
+{
+  "profile": {
+    "name": "Tobias Arraiza",
+    "role": {
+      "es": "Diseñador Multimedial, Diseñador UX/UI y Desarrollador Frontend Creativo",
+      "en": "Multimedia Designer, UX/UI Designer & Creative Frontend Developer"
+    },
+    "location": "CABA, Buenos Aires, Argentina",
+    "languages": ["Español (nativo)", "Inglés (profesional / trabajo remoto)"],
+    "availability": {
+      "es": "Disponible para puestos remotos, híbridos en CABA y proyectos freelance end-to-end.",
+      "en": "Available for remote roles, hybrid roles in Buenos Aires, and end-to-end freelance projects."
+    },
+    "contact": {
+      "email": "tobiasarraiza17@gmail.com",
+      "phone": "+54 9 11 38032652",
+      "github": "https://github.com/LagartoJuancho17",
+      "linkedin": "https://www.linkedin.com/in/tobias-arraiza/",
+      "behance": "https://www.behance.net/tobiasarraiza17",
+      "instagram": "https://www.instagram.com/tobiasarraiza_/"
+    },
+    "visualStyle": {
+      "es": "Minimalismo editorial oscuro con alto contraste, tipografía grotesk protagonista, microinteracciones fluidas (GSAP/Lenis), 3D en tiempo real y detalles táctiles que conectan diseño visual con ingeniería real.",
+      "en": "High-contrast dark editorial minimalism with bold grotesk typography, fluid micro-interactions (GSAP/Lenis), real-time 3D, and tactile details that bridge visual design with real engineering."
+    },
+    "whyHireMe": {
+      "es": "Uno diseño visual (Branding, UX/UI, dirección de arte) con desarrollo real en producción (React, Next.js, Three.js, GSAP, SwiftUI, Kotlin, visión por computadora e IA generativa). Ya trabajé de forma remota para equipos en EE.UU. (Spin Two) y Colombia (Uttil), y también construyo productos completos end-to-end desde la identidad hasta el deploy.",
+      "en": "I bridge visual design (Branding, UX/UI, art direction) with real production engineering (React, Next.js, Three.js, GSAP, SwiftUI, Kotlin, computer vision, and generative AI). I've worked remotely for teams in the US (Spin Two) and Colombia (Uttil), and I also ship complete end-to-end products from brand identity to deployment."
+    },
+    "howIWork": {
+      "es": "Arranco entendiendo el problema y el usuario, armo un sistema visual claro (tipografía, paleta, componentes en Figma) y paso rápido a prototipos interactivos y código real en producción. En equipo suelo liderar dirección visual, arquitectura interactiva y desarrollo/edición clave.",
+      "en": "I start by understanding the problem and user, build a clear visual system (typography, palette, Figma components), and move quickly into interactive prototypes and real production code. In teams I typically lead visual direction, interactive architecture, and core engineering or editing."
+    },
+    "services": [
+      "Branding",
+      "Identidad Visual",
+      "UX Experience",
+      "Diseño de Interfaces (UI)",
+      "Desarrollo FrontEnd",
+      "Experiencias Web 3D (Three.js / WebGL)",
+      "Apps Multiplataforma (Next.js, SwiftUI, Kotlin)",
+      "Projection Mapping e Instalaciones Interactivas",
+      "Dirección Creativa con IA Generativa"
+    ],
+    "stack": {
+      "webAndMobile": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Three.js / WebGL",
+        "GSAP & ScrollTrigger",
+        "Lenis",
+        "Tailwind CSS",
+        "Vite",
+        "Firebase / Firestore",
+        "SwiftUI (iOS)",
+        "Kotlin (Android)"
+      ],
+      "designAndProduction": [
+        "Figma",
+        "Framer",
+        "Illustrator",
+        "Photoshop",
+        "After Effects",
+        "Premiere Pro",
+        "Autodesk Maya (3D)"
+      ]
+    },
+    "education": [
+      {
+        "institution": "Universidad Maimónides (UMAI) – CABA, Argentina",
+        "degree": "Licenciatura en Diseño Multimedial",
+        "graduation": "2027 (en curso)",
+        "focus": [
+          "Desarrollo Web Avanzado",
+          "UX Research",
+          "Animación Digital",
+          "Identidad de Marca"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Spin Two",
+        "location": "Texas, USA (remoto)",
+        "role": "Diseñador UX/UI",
+        "period": "Jun 2025 – Ago 2025",
+        "highlights": "Diseño de wireframes y prototipos interactivos en Figma validados con escenarios reales; creación de UI Kit y sistema de diseño escalable."
+      },
+      {
+        "company": "Uttil",
+        "location": "Bogotá, Colombia (remoto)",
+        "role": "Desarrollador / Diseñador UX/UI",
+        "period": "Ene 2025 – Jun 2025",
+        "highlights": "Diseño integral de la app móvil de alquiler de autos, priorizando usabilidad, claridad y coherencia con la identidad de marca."
+      },
+      {
+        "company": "Gimnasio KAHA (Freelance)",
+        "location": "CABA, Argentina",
+        "role": "Diseñador Gráfico",
+        "period": "Dic 2024 – Feb 2025",
+        "highlights": "Identidad visual completa, manual de marca y piezas gráficas para publicidad digital, cartelería, redes e indumentaria."
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "nothing-phone-3a-showcase",
+      "path": "/project/nothing-phone-3a-showcase",
+      "year": "2026",
+      "client": "Nothing (Concept Showcase)",
+      "category": "UX/UI",
+      "title": "Nothing Phone (3a) - Experiencia Interactiva 3D",
+      "summary": "Experiencia web 3D interactiva para presentar el Nothing Phone (3a) en sus 3 variantes (Black, White, Blue) con modelos GLB descompuestos, despiece lateral guiado por scroll, Canvas LED dot-matrix y modo 3D Lab.",
+      "myRole": "Dirección creativa, separación y optimización de modelos 3D (.glb), diseño UI/UX editorial y desarrollo frontend con Three.js, GSAP ScrollTrigger y Lenis.",
+      "outcome": "Showcase en producción a 60 fps con 3 variantes 3D en tiempo real, despiece por scroll y assets optimizados.",
+      "link": "https://nothing-phone-3a-showcase.vercel.app/"
+    },
+    {
+      "id": "sieza-gym",
+      "path": "/project/sieza-gym",
+      "year": "2026",
+      "client": "SiezaGym",
+      "category": "UX/UI",
+      "title": "SiezaGym - Plataforma de Entrenamiento Web & Mobile",
+      "summary": "Plataforma integral de entrenamiento de fuerza e hipertrofia para atletas, entrenadores y administradores, sincronizada en tiempo real en Web (Next.js), iOS (SwiftUI) y Android (Kotlin) sobre Firestore.",
+      "myRole": "Identidad visual (Noche, Brasa #FF4500 y Plata), arquitectura UX/UI multiplataforma y desarrollo completo en Web, iOS y Android.",
+      "outcome": "Ecosistema en producción en 3 plataformas sincronizadas con más de 890 tests automatizados, Dynamic Island, widgets nativos, Apple Health y analíticas de 1RM.",
+      "link": "https://sieza-gym.vercel.app/"
+    },
+    {
+      "id": "drillot-ai-studio",
+      "path": "/project/drillot-ai-studio",
+      "year": "2026",
+      "client": "Drillot Studio",
+      "category": "UX/UI",
+      "title": "Drillot Studio - AI Creative Playground",
+      "summary": "Laboratorio y playground web de generación de imagen y video con IA para experimentar, curar y publicar piezas visuales en 3 modos de vista (Vertical, Horizontal y Grid).",
+      "myRole": "Dirección creativa, generación con IA, diseño UI/UX editorial y desarrollo web.",
+      "outcome": "Archivo interactivo vivo y responsive para compartir procesos y exploraciones con IA."
+    },
+    {
+      "id": "post-it-wall-game",
+      "path": "/project/post-it-wall-game",
+      "year": "2026",
+      "client": "Post-It Wall Game",
+      "category": "Mapping",
+      "title": "Post-It Wall - Juego Interactivo con Mapping",
+      "summary": "Instalación interactiva que combina visión por computadora, física 2D y projection mapping en tiempo real: pegando post-its de colores en una pared, los jugadores desvían pelotas proyectadas hasta la llegada.",
+      "myRole": "Conceptualización, calibración de cámara/proyector, detección de post-its en vivo, física del juego y panel web de control.",
+      "outcome": "Instalación tangible playable en vivo con disparo por gestos de mano y múltiples niveles."
+    },
+    {
+      "id": "star-wars-web",
+      "path": "/project/star-wars-web",
+      "year": "2026",
+      "client": "Drillot Wars",
+      "category": "UX/UI",
+      "title": "Drillot Wars - Experiencia Web Interactiva",
+      "summary": "Experiencia web 3D inspirada en Star Wars con mapa galáctico, saltos al hiperespacio, planetas como Tatooine y Mustafar, cronología Episodios I–VI, forja de sable y duelo jugable en Mustafar con control por mano por cámara.",
+      "myRole": "Diseño web interactivo, dirección de arte oscura y desarrollo 3D/interactivo.",
+      "outcome": "Experiencia inmersiva desplegada online en Vercel.",
+      "link": "https://star-wars-galaxy-atlas.vercel.app/"
+    },
+    {
+      "id": "colab",
+      "path": "/project/colab",
+      "year": "2026",
+      "client": "COLAB Streaming | UMAI",
+      "category": "Branding",
+      "title": "COLAB Streaming - Identidad Integral y Campaña",
+      "summary": "Identidad visual y campaña integral para el canal de streaming universitario de UMAI, con 4 franjas cromáticas para los programas Cover, Collage, Corta y Cosmos.",
+      "myRole": "Dirección visual del sistema de marca, diseño de sub-marcas, piezas digitales, motion graphics y desarrollo de la landing page.",
+      "outcome": "Identidad unificada para 4 programas, 8 aplicaciones impresas, stand modular de 12 m² y ecosistema digital listo para lanzamiento."
+    },
+    {
+      "id": "longbow",
+      "path": "/project/longbow",
+      "year": "2026",
+      "client": "LongBow",
+      "category": "UX/UI",
+      "title": "LongBow - Sports Car Experience",
+      "summary": "Diseño y desarrollo web interactivo para una propuesta de autos deportivos eléctricos de alto rendimiento (FEV), con animaciones fluidas y arquitectura visual minimalista.",
+      "link": "https://autos-lujo-longbow-y3yg.vercel.app/"
+    },
+    {
+      "id": "portela",
+      "path": "/project/portela",
+      "year": "2026",
+      "client": "Portela Café",
+      "category": "Branding",
+      "title": "Portela Café - Identidad y Packaging",
+      "summary": "Identidad visual integral, tipografía personalizada, packaging (vasos y cajas), indumentaria y diseño editorial de menú inspirados en fachadas clásicas porteñas.",
+      "link": "https://www.instagram.com/cafe.portela/"
+    },
+    {
+      "id": "uttil",
+      "path": "/project/uttil",
+      "year": "2025",
+      "client": "Uttil",
+      "category": "UX/UI",
+      "title": "Uttil - App de Alquiler de Autos",
+      "summary": "Identidad visual y diseño UI/UX para una app de alquiler de coches enfocada en simplificar la búsqueda, comparación y reserva en tiempo real."
+    },
+    {
+      "id": "nadar",
+      "path": "/project/nadar",
+      "year": "2026",
+      "client": "Nadar",
+      "category": "UX/UI",
+      "title": "Nadar - App Design",
+      "summary": "App para nadadores enfocada en registro de entrenamientos, toma de tiempos, gráficos de métricas y búsqueda de competencias para profesionalizar la natación argentina."
+    },
+    {
+      "id": "mapping",
+      "path": "/project/mapping",
+      "year": "2025",
+      "client": "UMAI",
+      "category": "Mapping",
+      "title": "UMAI - Mapping",
+      "summary": "Instalación de projection mapping gamificada donde el espacio físico responde a sensores y acciones del usuario sin joysticks tradicionales.",
+      "myRole": "Programación de la interacción, calibración del projection mapping e integración de visuales reactivos en tiempo real.",
+      "outcome": "Instalación interactiva exhibida en UMAI, jugada en vivo por el público mediante inputs físicos."
+    },
+    {
+      "id": "madres-de-mayo",
+      "path": "/project/madres-de-mayo",
+      "year": "2026",
+      "client": "Madres de Plaza de Mayo | CGT",
+      "category": "Video",
+      "title": "Madres de Mayo",
+      "summary": "Documental sobre las Madres de Plaza de Mayo combinando material de archivo histórico con testimonios.",
+      "myRole": "Edición audiovisual, montaje narrativo y postproducción de testimonios y material de archivo histórico.",
+      "outcome": "Pieza documental finalizada junto a CGT y Madres de Plaza de Mayo, optimizada para proyección y difusión digital."
+    },
+    {
+      "id": "drillot",
+      "path": "/project/drillot",
+      "year": "2026",
+      "client": "Drillot",
+      "category": "Branding / Web",
+      "title": "Drillot - Creación de Identidad y Web",
+      "summary": "Identidad de marca, diseño web y tienda online para el emprendimiento propio de cuadros Drillot.",
+      "link": "https://drillot.com.ar"
+    }
+  ],
+  "archive": [
+    {
+      "id": "robot-3d",
+      "name": "Robot 3D",
+      "category": "Modelado 3D",
+      "description": "Personaje robot 3D modelado, texturizado e iluminado en Autodesk Maya con estética retro-estilizada, acabados metálicos cálidos y stickers personalizados."
+    },
+    {
+      "id": "bold",
+      "name": "Bold",
+      "category": "Diseño de Logo",
+      "description": "Marca personal sólida con logotipo de tipografía audaz."
+    },
+    {
+      "id": "pokedle",
+      "name": "Pokedle",
+      "category": "Juego Web",
+      "description": "Pokedex interactiva con desafío diario para adivinar el Pokémon secreto y quiz.",
+      "link": "https://pokedlee.vercel.app/"
+    },
+    {
+      "id": "vans",
+      "name": "Vans",
+      "category": "Video",
+      "description": "Video promocional dinámico centrado en cultura urbana y deportes de acción."
+    },
+    {
+      "id": "spotify-logo",
+      "name": "Spotify Logo",
+      "category": "Video",
+      "description": "Exploración de logotipo animado para Spotify."
+    },
+    {
+      "id": "mac-miller",
+      "name": "Mac Miller",
+      "category": "Video",
+      "description": "Tributo y exploración visual audiovisual para Mac Miller."
+    }
+  ],
+  "fixedFaq": [
+    {
+      "id": "hire-me",
+      "keywords": [
+        "contratarias", "contratar", "por que contratarte", "porque contratarte",
+        "hire", "should i hire", "vale la pena", "fortalezas", "diferencial",
+        "destacas", "strengths", "why you"
+      ],
+      "answer": {
+        "es": "Sí, especialmente si buscás un perfil híbrido que une diseño visual (Branding, UX/UI) con desarrollo real en producción (React, Next.js, Three.js, GSAP, SwiftUI, Kotlin, visión por computadora e IA generativa). Ya trabajé en equipos remotos para EE.UU. (Spin Two) y Colombia (Uttil), además de liderar proyectos propios end-to-end desde la identidad hasta el deploy.",
+        "en": "Yes—especially if you need a hybrid profile bridging visual design (Branding, UX/UI) with real production engineering (React, Next.js, Three.js, GSAP, SwiftUI, Kotlin, computer vision, and generative AI). I've worked remotely for teams in the US (Spin Two) and Colombia (Uttil), while also shipping end-to-end projects from identity to production."
+      },
+      "citations": [
+        { "label": { "es": "Información & Experiencia", "en": "Information & Experience" }, "path": "/information" },
+        { "label": { "es": "Nothing Phone (3a) 3D", "en": "Nothing Phone (3a) 3D" }, "path": "/project/nothing-phone-3a-showcase" },
+        { "label": { "es": "SiezaGym (Web/iOS/Android)", "en": "SiezaGym (Web/iOS/Android)" }, "path": "/project/sieza-gym" }
+      ]
+    },
+    {
+      "id": "stack",
+      "keywords": [
+        "stack", "tecnologias", "herramientas", "programas", "software",
+        "sabes usar", "lenguajes", "frameworks", "tools", "tech",
+        "react", "figma", "gsap", "tailwind", "typescript", "threejs", "swiftui", "kotlin"
+      ],
+      "answer": {
+        "es": "En desarrollo trabajo con React, Next.js, TypeScript, JavaScript, Three.js/WebGL, GSAP, Tailwind CSS, Firebase, SwiftUI (iOS) y Kotlin (Android). En diseño y producción utilizo Figma, Framer, Illustrator, Photoshop, After Effects, Premiere Pro y Autodesk Maya para 3D.",
+        "en": "In development I work with React, Next.js, TypeScript, JavaScript, Three.js/WebGL, GSAP, Tailwind CSS, Firebase, SwiftUI (iOS), and Kotlin (Android). In design and production I use Figma, Framer, Illustrator, Photoshop, After Effects, Premiere Pro, and Autodesk Maya for 3D."
+      },
+      "citations": [
+        { "label": { "es": "Información · Tecnologías", "en": "Information · Tech Stack" }, "path": "/information" },
+        { "label": { "es": "SiezaGym", "en": "SiezaGym" }, "path": "/project/sieza-gym" },
+        { "label": { "es": "Archivo · Robot 3D (Maya)", "en": "Archive · Robot 3D (Maya)" }, "path": "/archive" }
+      ]
+    },
+    {
+      "id": "experience",
+      "keywords": [
+        "experiencia", "trabajo", "trabajos", "cv", "resume", "empresas",
+        "clientes", "spin two", "uttil", "kaha", "trayectoria", "work history", "background"
+      ],
+      "answer": {
+        "es": "Tengo experiencia remota como Diseñador UX/UI en Spin Two (Texas, EE.UU. · Jun–Ago 2025) creando wireframes, prototipos y UI Kits en Figma; como Desarrollador/Diseñador UX/UI en Uttil (Bogotá, Colombia · Ene–Jun 2025) diseñando su app móvil de alquiler de autos; y en proyectos freelance de branding y producto como Gimnasio KAHA, Portela Café, SiezaGym y Drillot.",
+        "en": "I have remote experience as a UX/UI Designer at Spin Two (Texas, USA · Jun–Aug 2025) building wireframes, prototypes, and UI Kits in Figma; as a UX/UI Designer at Uttil (Bogotá, Colombia · Jan–Jun 2025) designing their car rental mobile app; plus freelance branding and product projects including KAHA Gym, Portela Café, SiezaGym, and Drillot."
+      },
+      "citations": [
+        { "label": { "es": "Información · Experiencia", "en": "Information · Experience" }, "path": "/information" },
+        { "label": { "es": "Proyecto Uttil", "en": "Uttil Project" }, "path": "/project/uttil" },
+        { "label": { "es": "Portela Café", "en": "Portela Café" }, "path": "/project/portela" }
+      ]
+    },
+    {
+      "id": "education",
+      "keywords": [
+        "estudios", "educacion", "universidad", "carrera", "umai",
+        "maimonides", "titulo", "grado", "education", "degree", "study"
+      ],
+      "answer": {
+        "es": "Estudio la carrera de Diseño Multimedial en la Universidad Maimónides (UMAI, CABA, Argentina), con graduación prevista para 2027. Mi formación abarca Desarrollo Web Avanzado, UX Research, Animación Digital e Identidad de Marca.",
+        "en": "I'm pursuing a degree in Multimedia Design at Maimonides University (UMAI, Buenos Aires, Argentina), expected to graduate in 2027. My coursework covers Advanced Web Development, UX Research, Digital Animation, and Brand Identity."
+      },
+      "citations": [
+        { "label": { "es": "Información · Educación", "en": "Information · Education" }, "path": "/information" },
+        { "label": { "es": "COLAB Streaming | UMAI", "en": "COLAB Streaming | UMAI" }, "path": "/project/colab" }
+      ]
+    },
+    {
+      "id": "teamwork-role",
+      "keywords": [
+        "equipo", "como trabajas", "mi rol", "rol", "proceso", "metodologia",
+        "colaboracion", "team", "how do you work", "workflow", "process"
+      ],
+      "answer": {
+        "es": "En proyectos en equipo suelo asumir la dirección visual, la arquitectura interactiva y el desarrollo o edición clave. Por ejemplo: en COLAB Streaming lideré la dirección visual del sistema de marca, motion y landing; en UMAI Mapping programé la interacción y visuales reactivos; y en Madres de Mayo realicé la edición y montaje narrativo del documental.",
+        "en": "In team projects I typically take on visual direction, interactive architecture, and core development or post-production. For example: in COLAB Streaming I led the brand system's visual direction, motion, and landing page; in UMAI Mapping I coded the interaction layer and reactive visuals; and in Madres de Mayo I handled editing and narrative assembly."
+      },
+      "citations": [
+        { "label": { "es": "COLAB Streaming", "en": "COLAB Streaming" }, "path": "/project/colab" },
+        { "label": { "es": "UMAI - Mapping", "en": "UMAI - Mapping" }, "path": "/project/mapping" },
+        { "label": { "es": "Madres de Mayo", "en": "Madres de Mayo" }, "path": "/project/madres-de-mayo" }
+      ]
+    },
+    {
+      "id": "projects-overview",
+      "keywords": [
+        "proyectos", "destacados", "mejor proyecto", "mejores proyectos",
+        "portfolio", "que hiciste", "muestra", "projects", "featured", "best work"
+      ],
+      "answer": {
+        "es": "Mis proyectos más recientes abarcan experiencias web 3D interactivas (Nothing Phone 3a Showcase, Drillot Wars, LongBow), una plataforma multiplataforma Web/iOS/Android (SiezaGym), un playground de contenido con IA generativa (Drillot Studio), instalaciones con visión por computadora y projection mapping (Post-It Wall Game, UMAI Mapping) e identidades completas de marca (COLAB Streaming, Portela Café, Drillot).",
+        "en": "My recent work spans interactive 3D web experiences (Nothing Phone 3a Showcase, Drillot Wars, LongBow), a Web/iOS/Android training platform (SiezaGym), a generative AI content playground (Drillot Studio), computer-vision & projection mapping installations (Post-It Wall Game, UMAI Mapping), and full brand identities (COLAB Streaming, Portela Café, Drillot)."
+      },
+      "citations": [
+        { "label": { "es": "Ver todos los Proyectos", "en": "View all Projects" }, "path": "/projects" },
+        { "label": { "es": "Nothing Phone (3a)", "en": "Nothing Phone (3a)" }, "path": "/project/nothing-phone-3a-showcase" },
+        { "label": { "es": "SiezaGym", "en": "SiezaGym" }, "path": "/project/sieza-gym" }
+      ]
+    },
+    {
+      "id": "contact-availability",
+      "keywords": [
+        "contacto", "contactar", "mail", "email", "correo", "telefono", "whatsapp",
+        "disponible", "disponibilidad", "remoto", "donde vive", "de donde sos",
+        "donde sos", "pais", "nacionalidad", "argentina", "buenos aires", "ubicacion",
+        "contact", "reach", "availability", "location", "country", "where are you from"
+      ],
+      "answer": {
+        "es": "Estoy basado en CABA, Argentina, y trabajo tanto de forma remota (ya trabajé con equipos en EE.UU. y Colombia) como en proyectos freelance. Podés escribirme a tobiasarraiza17@gmail.com o por teléfono/WhatsApp al +54 9 11 38032652.",
+        "en": "I'm based in Buenos Aires, Argentina, and work both remotely (with past teams in the US and Colombia) and on freelance engagements. You can reach me at tobiasarraiza17@gmail.com or via phone/WhatsApp at +54 9 11 38032652."
+      },
+      "citations": [
+        { "label": { "es": "Información", "en": "Information" }, "path": "/information" },
+        { "label": { "es": "Inicio · Links de contacto", "en": "Home · Contact links" }, "path": "/" }
+      ]
+    },
+    {
+      "id": "visual-style",
+      "keywords": [
+        "estilo visual", "estilo", "estetica", "estetico", "diseno visual",
+        "visual style", "aesthetic", "design style"
+      ],
+      "answer": {
+        "es": "Mi estilo combina minimalismo editorial oscuro, tipografía grotesk protagonista, microinteracciones fluidas (GSAP/Lenis) y 3D en tiempo real para conectar dirección de arte con ingeniería real.",
+        "en": "My style blends dark editorial minimalism, bold grotesk typography, fluid micro-interactions (GSAP/Lenis), and real-time 3D to bridge art direction with real engineering."
+      },
+      "citations": [
+        { "label": { "es": "Nothing Phone (3a)", "en": "Nothing Phone (3a)" }, "path": "/project/nothing-phone-3a-showcase" },
+        { "label": { "es": "Drillot Wars", "en": "Drillot Wars" }, "path": "/project/star-wars-web" },
+        { "label": { "es": "Drillot Studio", "en": "Drillot Studio" }, "path": "/project/drillot-ai-studio" }
+      ]
+    },
+    {
+      "id": "ai-3d-interactive",
+      "keywords": [
+        "ia", "inteligencia artificial", "3d", "maya", "three", "mapping",
+        "vision por computadora", "interactivo", "ai", "generative", "interactive"
+      ],
+      "answer": {
+        "es": "Sí, exploro activamente IA generativa, 3D e interacción física: creé Drillot Studio (playground web de imagen y video con IA), experiencias 3D en navegador como Nothing Phone (3a) y Drillot Wars (incluso con control por mano mediante cámara), instalaciones de projection mapping como Post-It Wall Game y modelado 3D en Autodesk Maya.",
+        "en": "Yes—I actively work with generative AI, 3D, and physical interaction: I built Drillot Studio (an AI image & video playground), browser-based 3D showcases like Nothing Phone (3a) and Drillot Wars (including camera hand-tracking), projection mapping games like Post-It Wall Game, and 3D character modeling in Autodesk Maya."
+      },
+      "citations": [
+        { "label": { "es": "Drillot Studio (IA)", "en": "Drillot Studio (AI)" }, "path": "/project/drillot-ai-studio" },
+        { "label": { "es": "Nothing Phone (3a)", "en": "Nothing Phone (3a)" }, "path": "/project/nothing-phone-3a-showcase" },
+        { "label": { "es": "Post-It Wall Game", "en": "Post-It Wall Game" }, "path": "/project/post-it-wall-game" }
+      ]
+    }
+  ]
+}

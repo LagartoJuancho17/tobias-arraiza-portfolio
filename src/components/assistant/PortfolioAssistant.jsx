@@ -4,7 +4,6 @@ import { useLanguage } from "../../context/LanguageContext";
 import {
   matchFixedBank,
   matchPortfolioData,
-  buildPortfolioContext,
   starterQuestions,
 } from "../../data/assistantBank";
 import "./PortfolioAssistant.css";
@@ -80,7 +79,6 @@ const PortfolioAssistant = () => {
         body: JSON.stringify({
           question,
           language,
-          context: buildPortfolioContext(),
         }),
       });
       const data = await resp.json();

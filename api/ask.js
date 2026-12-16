@@ -1,4 +1,14 @@
+import fs from "node:fs";
 import { recordAnonymousQuestion } from "./log-question.js";
+
+const knowledge = JSON.parse(
+  fs.readFileSync(new URL("../src/data/tobiasKnowledge.json", import.meta.url), "utf8")
+);
+const SERVER_CONTEXT = {
+  profile: knowledge.profile,
+  projects: knowledge.projects,
+  archive: knowledge.archive,
+};
 
 const VALID_STATIC_PATHS = new Set(["/", "/projects", "/archive", "/information"]);
 
@@ -15,7 +25,7 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: "Method not allowed" });
   }
 
-  const { question, language = "es", context } = req.body || {};
+  const { question, language = "es" } = req.body || {};
   if (!question || typeof question !== "string" || !question.trim()) {
     return res.status(400).json({ error: "Missing question" });
   }
@@ -32,7 +42,7 @@ export default async function handler(req, res) {
   }
 
   const validProjectPaths = new Set(
-    (context?.projects || []).map((p) => p.path).filter(Boolean)
+    (SERVER_CONTEXT.projects || []).map((p) => p.path).filter(Boolean)
   );
 
   const systemPrompt =
@@ -61,7 +71,7 @@ export default async function handler(req, res) {
               role: "user",
               parts: [
                 {
-                  text: `${systemPrompt}\n\nPORTFOLIO_DATA:\n${JSON.stringify(context || {})}\n\nQUESTION:\n${trimmedQuestion}`,
+                  text: `${systemPrompt}\n\nPORTFOLIO_DATA:\n${JSON.stringify(SERVER_CONTEXT)}\n\nQUESTION:\n${trimmedQuestion}`,
                 },
               ],
             },
