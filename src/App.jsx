@@ -15,6 +15,7 @@ const Projects = lazy(() => import("./pages/projects/Projects"));
 const Archive = lazy(() => import("./pages/archive/Archive"));
 const Information = lazy(() => import("./pages/information/Information"));
 const SampleProject = lazy(() => import("./pages/sampleproject/SampleProject"));
+const PortfolioAssistant = lazy(() => import("./components/assistant/PortfolioAssistant"));
 
 function App() {
   const location = useLocation();
@@ -66,6 +67,9 @@ function App() {
           }
         />
       ) : null}
+      <Suspense fallback={null}>
+        <PortfolioAssistant />
+      </Suspense>
     </LanguageProvider>
   );
 }
