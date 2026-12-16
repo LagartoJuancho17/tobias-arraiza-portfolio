@@ -195,11 +195,19 @@ export const fixedAnswerBank = [
       "disponibilidad",
       "remoto",
       "donde vive",
+      "de donde sos",
+      "donde sos",
+      "pais",
+      "nacionalidad",
+      "argentina",
+      "buenos aires",
       "ubicacion",
       "contact",
       "reach",
       "availability",
       "location",
+      "country",
+      "where are you from",
     ],
     answer: {
       es: "Estoy basado en CABA, Argentina, y trabajo tanto de forma remota (ya trabajé con equipos en EE.UU. y Colombia) como en proyectos freelance. Podés escribirme a tobiasarraiza17@gmail.com o por teléfono/WhatsApp al +54 9 11 38032652.",
@@ -254,11 +262,14 @@ export const starterQuestions = {
 
 /**
  * TIER 1 MATCHER — Matches recruiter questions against the fixed bank ($0).
+ * Uses whole-word / phrase boundary matching so short keywords like "ai" or "ia"
+ * never false-match inside words like "pais" or "experiencia".
  */
 export function matchFixedBank(question, language = "es") {
   const q = normalizeText(question);
   if (!q) return null;
 
+  const paddedQ = ` ${q} `;
   let best = null;
   let bestScore = 0;
 
@@ -266,7 +277,7 @@ export function matchFixedBank(question, language = "es") {
     let score = 0;
     for (const kw of entry.keywords) {
       const nkw = normalizeText(kw);
-      if (q.includes(nkw)) {
+      if (paddedQ.includes(` ${nkw} `)) {
         // Multi-word phrase matches weigh more than single words
         score += nkw.includes(" ") ? 3 : 1.5;
       }
